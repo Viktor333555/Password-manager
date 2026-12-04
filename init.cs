@@ -14,7 +14,8 @@ namespace ITprojektS
     public class init
     {
 
-        public static byte[] CreateVaultKey(string masterpassword, byte[] secretKey) 
+        public static byte[] CreateVaultKey(string masterpassword, byte[] secretKey)
+        {
             int iterations = 10000;
             using (Rfc2898DeriveBytes VaultKeyString = new Rfc2898DeriveBytes(masterpassword, secretKey, iterations))
             {
